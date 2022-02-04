@@ -1,0 +1,3 @@
+= Welcome to the gollum-multirender-omniauth wiki!
+
+Notes on how to setup and configure this container will be placed here.  This is not a true source of knowledge.  Much of this is pieced together from other places.  Reading the gollum wiki and docker documents will help alot.
